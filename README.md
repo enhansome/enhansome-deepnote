@@ -51,19 +51,19 @@ search: <a href="https://github.com/search?type=Repositories&q=deepnote"> deepno
 
 ## Other Awesome Lists
 
-* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,654 | 🐛 17 | 🌐 Python | 📅 2026-11-28
-* [awesome-public-datasets](https://github.com/caesar0301/awesome-public-datasets) ⭐ 80,543 | 🐛 171 | 📅 2026-11-27
-* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,928 | 🐛 41 | 🌐 Python | 📅 2026-11-27
-* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,379 | 🐛 2 | 📅 2026-11-27
-* [machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) ⭐ 28,881 | 🐛 33 | 📅 2024-06-11
-* [pytudes](https://github.com/norvig/pytudes) ⭐ 24,440 | 🐛 32 | 🌐 Jupyter Notebook | 📅 2026-11-27
+* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,876 | 🐛 18 | 🌐 Python | 📅 2026-11-28
+* [awesome-public-datasets](https://github.com/caesar0301/awesome-public-datasets) ⭐ 80,550 | 🐛 172 | 📅 2026-11-28
+* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,937 | 🐛 41 | 🌐 Python | 📅 2026-11-27
+* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,381 | 🐛 1 | 📅 2026-11-27
+* [machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) ⭐ 28,880 | 🐛 33 | 📅 2024-06-11
+* [pytudes](https://github.com/norvig/pytudes) ⭐ 24,438 | 🐛 32 | 🌐 Jupyter Notebook | 📅 2026-11-28
 * [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,533 | 🐛 34 | 📅 2026-02-08
-* [awesome-aws](https://github.com/donnemartin/awesome-aws) ⭐ 14,203 | 🐛 109 | 🌐 Python | 📅 2024-03-12
-* [lists](https://github.com/jnv/lists) ⭐ 11,685 | 🐛 10 | 📅 2026-11-05
+* [awesome-aws](https://github.com/donnemartin/awesome-aws) ⭐ 14,199 | 🐛 109 | 🌐 Python | 📅 2024-03-12
+* [lists](https://github.com/jnv/lists) ⭐ 11,688 | 🐛 10 | 📅 2026-11-05
 * [awesome-machine-learning-on-source-code](https://github.com/src-d/awesome-machine-learning-on-source-code) ⭐ 6,682 | 🐛 8 | 📅 2020-12-03
 * [awesome-r](https://github.com/qinwf/awesome-R) ⭐ 6,546 | 🐛 30 | 🌐 R | 📅 2025-09-18
 * [awesome-graph-classification](https://github.com/benedekrozemberczki/awesome-graph-classification) ⭐ 4,805 | 🐛 0 | 🌐 Python | 📅 2023-03-18
-* [awesome-dataviz](https://github.com/fasouto/awesome-dataviz) ⭐ 4,471 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-11
+* [awesome-dataviz](https://github.com/fasouto/awesome-dataviz) ⭐ 4,472 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-11
 * [awesome-decision-tree-papers](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) ⭐ 2,479 | 🐛 4 | 🌐 Python | 📅 2025-12-28
 * [awesome-fraud-detection-papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) ⭐ 1,845 | 🐛 3 | 🌐 Python | 📅 2026-01-05
 * [awesome-datascience-ideas](https://github.com/JosPolfliet/awesome-datascience-ideas) ⚠️ Archived
@@ -96,4 +96,4 @@ NzA2NV19
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
